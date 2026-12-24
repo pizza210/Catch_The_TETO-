@@ -1,6 +1,6 @@
 extends Sprite2D
 
-var speed = 530
+var speed = 550
 
 
 
