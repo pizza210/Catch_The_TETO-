@@ -3,7 +3,17 @@
 [ext_resource type="Texture2D" uid="uid://ordk3f24kmkj" path="res://teto4.png" id="1_482a3"]
 [ext_resource type="Script" uid="uid://v6rlopx6m3rc" path="res://teto.gd" id="2_syo05"]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pxnbn"]
+radius = 130.61224
+height = 269.38776
+
 [node name="Teto" type="Sprite2D" unique_id=1749770244]
 scale = Vector2(0.245, 0.25)
 texture = ExtResource("1_482a3")
 script = ExtResource("2_syo05")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=881364321]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1958480180]
+position = Vector2(-4.0816326, 96)
+shape = SubResource("CapsuleShape2D_pxnbn")

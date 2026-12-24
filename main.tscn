@@ -5,6 +5,15 @@
 [ext_resource type="Texture2D" uid="uid://crkpfubbomspi" path="res://art/basket.png" id="2_h2yge"]
 [ext_resource type="Script" uid="uid://cd5ojv1ccw77" path="res://basket.gd" id="3_h2yge"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ow0we"]
+size = Vector2(141, 23)
+
+[sub_resource type="LabelSettings" id="LabelSettings_1bvp3"]
+font_size = 40
+font_color = Color(1, 0.9677882, 0.9753238, 1)
+outline_size = 5
+outline_color = Color(0, 0.13074112, 1, 1)
+
 [node name="Main" type="Node2D" unique_id=1829000354]
 script = ExtResource("1_1bvp3")
 
@@ -17,7 +26,45 @@ position = Vector2(585, 525)
 texture = ExtResource("2_h2yge")
 script = ExtResource("3_h2yge")
 
+[node name="Area2D" type="Area2D" parent="Basket" unique_id=1595225875]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Basket/Area2D" unique_id=25029567]
+position = Vector2(-4.5, -30.5)
+shape = SubResource("RectangleShape2D_ow0we")
+
 [node name="Timer" type="Timer" parent="." unique_id=31931257]
 autostart = true
 
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=198911711]
+
+[node name="ScoreLabel" type="Label" parent="CanvasLayer" unique_id=2091396791]
+offset_left = 24.0
+offset_top = 16.0
+offset_right = 175.0
+offset_bottom = 71.0
+text = "Score: 0"
+label_settings = SubResource("LabelSettings_1bvp3")
+
+[node name="LivesLabel" type="Label" parent="CanvasLayer" unique_id=637306402]
+offset_left = 954.0
+offset_top = 24.0
+offset_right = 1105.0
+offset_bottom = 79.0
+text = "Lives: 3"
+label_settings = SubResource("LabelSettings_1bvp3")
+
+[node name="GameOverLabel" type="Label" parent="CanvasLayer" unique_id=187947937]
+visible = false
+offset_left = 330.0
+offset_top = 250.0
+offset_right = 817.0
+offset_bottom = 421.0
+theme_override_colors/font_color = Color(1, 0, 0.012401104, 1)
+text = "GAME OVER
+U FAILED TO CATCH TETO
+DID'T U ? (>.<)!"
+label_settings = SubResource("LabelSettings_1bvp3")
+horizontal_alignment = 1
+
+[connection signal="area_entered" from="Basket/Area2D" to="Basket" method="_on_area_2d_area_entered"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

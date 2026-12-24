@@ -15,4 +15,5 @@ func _ready():
 func _process(delta):
 	position.y += speed * delta
 	if position.y > 700:
+		get_parent().lose_life()
 		queue_free()
