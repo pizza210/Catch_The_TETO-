@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cqcwphg8hujmi"]
+
+[ext_resource type="Texture2D" uid="uid://ordk3f24kmkj" path="res://teto4.png" id="1_482a3"]
+[ext_resource type="Script" uid="uid://v6rlopx6m3rc" path="res://teto.gd" id="2_syo05"]
+
+[node name="Teto" type="Sprite2D" unique_id=1749770244]
+scale = Vector2(0.245, 0.25)
+texture = ExtResource("1_482a3")
+script = ExtResource("2_syo05")

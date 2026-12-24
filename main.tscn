@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://tmod1j7wbtfh"]
+
+[ext_resource type="Texture2D" uid="uid://c4emxnb7x3mb1" path="res://art/background.png" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://b01vr56o1r5nc" path="res://main.gd" id="1_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://crkpfubbomspi" path="res://art/basket.png" id="2_h2yge"]
+[ext_resource type="Script" uid="uid://cd5ojv1ccw77" path="res://basket.gd" id="3_h2yge"]
+
+[node name="Main" type="Node2D" unique_id=1829000354]
+script = ExtResource("1_1bvp3")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1663174448]
+position = Vector2(576, 324)
+texture = ExtResource("1_0xm2m")
+
+[node name="Basket" type="Sprite2D" parent="." unique_id=1290466936]
+position = Vector2(585, 525)
+texture = ExtResource("2_h2yge")
+script = ExtResource("3_h2yge")
+
+[node name="Timer" type="Timer" parent="." unique_id=31931257]
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
