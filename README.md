@@ -17,6 +17,9 @@ Move left, right and catch TETO. Its a Endless game, TETO will come again and ag
 I feel so good after making a game based on my favorite vocaloid (KASANE TETO). Even tho this game is very simple but with teto song it feels amazing!
 I just hope It's safe to use Teto Tetoris song, Its an open-source non-commercial game btw:)
 
+# AI
+I used lil bit AI for debugging!
+
 # Credit
 The basket image are rendered from Noto Color Emoji by Google, licensed under the SIL Open Font License 1.1.
 TETO Plushie pngs from random google images.
